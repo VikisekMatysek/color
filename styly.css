@@ -1,0 +1,37 @@
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to right, #4bdde5, #060c70); 
+    font-family: 'Arial', sans-serif;
+    overflow: hidden; 
+}
+
+#hello {
+    position: absolute;
+    font-size: 3em;
+    cursor: pointer;
+    user-select: none;
+    color: #ffffff;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5); 
+    transition: all 0.3s ease; 
+    padding: 10px 20px;
+    background: linear-gradient(45deg, #ff6ec4, #7873f5);
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); 
+}
+
+#hello:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+#score {
+    text-align: center;
+    top: 15px;
+    left: 15px;
+    font-size: 60px;
+    font-weight: bold;
+    color: #ffffff;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+

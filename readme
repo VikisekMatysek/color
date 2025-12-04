@@ -1,0 +1,41 @@
+Minihra: Klikni na nadpis
+
+Jednoduchá interaktivní webová minihra pro začátečníky, která ukazuje základy HTML, CSS a JavaScriptu.
+
+Popis hry
+
+Na stránce je nadpis "Hello!", který se po kliknutí přesune na náhodné místo.
+
+Úkolem hráče je kliknout na nadpis co nejvícekrát.
+
+Po každém kliknutí se skóre zvyšuje a nadpis se přesune na nové místo.
+
+Jak to funguje
+
+HTML zobrazí nadpis a skóre.
+
+CSS zajišťuje vzhled nadpisu a umožňuje jeho pohyb po stránce.
+
+JavaScript sleduje kliknutí na nadpis:
+
+zvýší skóre,
+
+přepočítá náhodnou pozici nadpisu a přesune ho.
+
+Jak spustit hru
+
+Ulož soubory index.html a script.js do jedné složky.
+
+Otevři index.html v libovolném webovém prohlížeči.
+
+Klikni na nadpis a sbírej body!
+
+Učení pro začátečníky
+
+Manipulace s DOM (getElementById, style).
+
+Události (onclick).
+
+Generování náhodných čísel (Math.random()).
+
+Oddělení HTML, CSS a JavaScriptu.
